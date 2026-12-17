@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+
+# Build outputs
+.next/
+out/
+dist/
+build/
+.astro/
+.source/
+.contentlayer/
+.turbo/
+.vercel/
+*.tsbuildinfo
+next-env.d.ts
+
+# Environment & local state
+.env
+.env.*
+!.env.example
+!.env.schema
+
+# Logs & OS files
+*.log
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+.DS_Store
+Thumbs.db
